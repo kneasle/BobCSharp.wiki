@@ -13,6 +13,11 @@ new Method (string place_notation, string name, Classification classification, S
 
 When the first constructor is used, BobC# will automagically classify the method, and set the `is_little` and `is_differential` tags appropriately
 
+
+
+
+
+
 ### Arguments
 `string place_notation`: The place notation for the method as a string.  See the PlaceNotation page.
 
@@ -23,7 +28,10 @@ When the first constructor is used, BobC# will automagically classify the method
 `Stage stage`: The stage of the method, e.g. `Major`.  See the enums page.
 
 ### Optional Arguments
-`string override_title = null`: Set this value to override the default generated title.  This is used for awkward methods, such as `Grandsire Doubles`, which should be `Grandsire Bob Doubles`.
+```C#
+string override_title = null
+```
+Set this value to override the default generated title.  This is used for awkward methods, such as `Grandsire Doubles`, which should be `Grandsire Bob Doubles`.
 
 ```C#
 bool is_little = false;
